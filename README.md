@@ -28,7 +28,7 @@ OpenAI API
 Google Trends API (optional)
 ⚙️ Installation
 1️⃣ Clone the Repository
-git clone https://github.com/your-username/YOUTUBE-IDEA-GENERATOR-SMALL.git
+git clone https://github.com/REEGAN444/YOUTUBE-IDEA-GENERATOR-SMALLPROJ.git
 cd YOUTUBE-IDEA-GENERATOR-SMALL
 2️⃣ Create Virtual Environment
 conda create -n ai_env python=3.10
